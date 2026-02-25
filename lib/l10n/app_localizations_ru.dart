@@ -493,6 +493,24 @@ class AppLocalizationsRu extends AppLocalizations {
   String get tsResponsiveModeHint => 'Быстрый режим чтения торрента';
 
   @override
+  String get tsShowFSActiveTorrLabel => 'Отображать в файловой системе только активные торренты';
+
+  @override
+  String get tsShowFSActiveTorrHint => 'При включении, в ФС (FUSE, WebDAV и т.п.) показываются только активные торренты. Если выключено - будут отображаться все, что может вызвать одновременное подключение ко всем торрентам при открытии категории и замедлить работу.';
+
+  @override
+  String get tsEnableProxyLabel => 'Включить прокси через TorrServer';
+
+  @override
+  String get tsEnableProxyHint => 'Позволяет запрашивать данные (TMDB, постеры, анонсы) через TorrServer для обхода блокировок. Проверка: http://IP:8090/proxy/http://rutor.info';
+
+  @override
+  String get tsProxyHostsLabel => 'Список хостов для прокси';
+
+  @override
+  String get tsProxyHostsHint => 'Укажите домены через запятую. Поддерживаются маски, например: *themoviedb.org, *tmdb.org, rutor.info';
+
+  @override
   String get playerSettingsTitle => 'Настройки плеера';
 
   @override

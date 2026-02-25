@@ -46,6 +46,17 @@ class SettingsFieldGenerator extends ConsumerWidget {
           },
         ),
       );
+    } else if (value is List) {
+      return ListTile(
+        title: Text(label),
+        subtitle: DpadFormTextField(
+          initialValue: value.join(', '),
+          decoration: InputDecoration(hintText: hint, isDense: true),
+          onFieldSubmitted: (text) {
+            notifier.updateSetting(settingKey, text.split(',').map((e) => e.trim()).toList());
+          },
+        ),
+      );
     }
 
     return const SizedBox.shrink();

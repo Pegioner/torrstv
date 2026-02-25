@@ -30,15 +30,7 @@ class DpadFormTextField extends StatelessWidget {
     return Focus(
       onKeyEvent: _handleDirectionalKey,
 
-      child: TextFormField(
-        initialValue: initialValue,
-        keyboardType: keyboardType,
-        inputFormatters: inputFormatters,
-        decoration: decoration,
-        onFieldSubmitted: onFieldSubmitted,
-        validator: validator,
-        enabled: enabled,
-      ),
+      child: TextFormField(initialValue: initialValue, keyboardType: keyboardType, inputFormatters: inputFormatters, decoration: decoration, onFieldSubmitted: onFieldSubmitted, onChanged: onFieldSubmitted, validator: validator, enabled: enabled),
     );
   }
 }

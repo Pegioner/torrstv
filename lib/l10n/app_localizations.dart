@@ -1019,6 +1019,42 @@ abstract class AppLocalizations {
   /// **'Fast torrent reading mode'**
   String get tsResponsiveModeHint;
 
+  /// No description provided for @tsShowFSActiveTorrLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Show only active torrents in the file system'**
+  String get tsShowFSActiveTorrLabel;
+
+  /// No description provided for @tsShowFSActiveTorrHint.
+  ///
+  /// In en, this message translates to:
+  /// **'When enabled, only active torrents are shown in the FS (FUSE, WebDAV, etc.). If disabled, all torrents will be displayed, which may cause simultaneous connections to all torrents when opening a category and slowdown.'**
+  String get tsShowFSActiveTorrHint;
+
+  /// No description provided for @tsEnableProxyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable proxy through TorrServer'**
+  String get tsEnableProxyLabel;
+
+  /// No description provided for @tsEnableProxyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Allows requesting data (TMDB, posters, announcements) through TorrServer to bypass blocks. Test: http://IP:8090/proxy/http://rutor.info'**
+  String get tsEnableProxyHint;
+
+  /// No description provided for @tsProxyHostsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Proxy hosts list'**
+  String get tsProxyHostsLabel;
+
+  /// No description provided for @tsProxyHostsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter domains separated by commas. Masks are supported, e.g.: *themoviedb.org, *tmdb.org, rutor.info'**
+  String get tsProxyHostsHint;
+
   /// No description provided for @playerSettingsTitle.
   ///
   /// In en, this message translates to:

@@ -36,5 +36,8 @@ Map<String, ({String label, String hint})> getTorrServerMetadata(AppLocalization
     'DisablePEX': (label: l10n.tsDisablePEXLabel, hint: l10n.tsDisablePEXHint),
     'DisableUpload': (label: l10n.tsDisableUploadLabel, hint: l10n.tsDisableUploadHint),
     'ResponsiveMode': (label: l10n.tsResponsiveModeLabel, hint: l10n.tsResponsiveModeHint),
+    'ShowFSActiveTorr': (label: l10n.tsShowFSActiveTorrLabel, hint: l10n.tsShowFSActiveTorrHint),
+    'EnableProxy': (label: l10n.tsEnableProxyLabel, hint: l10n.tsEnableProxyHint),
+    'ProxyHosts': (label: l10n.tsProxyHostsLabel, hint: l10n.tsProxyHostsHint),
   };
 }

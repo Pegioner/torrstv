@@ -493,6 +493,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tsResponsiveModeHint => 'Fast torrent reading mode';
 
   @override
+  String get tsShowFSActiveTorrLabel => 'Show only active torrents in the file system';
+
+  @override
+  String get tsShowFSActiveTorrHint => 'When enabled, only active torrents are shown in the FS (FUSE, WebDAV, etc.). If disabled, all torrents will be displayed, which may cause simultaneous connections to all torrents when opening a category and slowdown.';
+
+  @override
+  String get tsEnableProxyLabel => 'Enable proxy through TorrServer';
+
+  @override
+  String get tsEnableProxyHint => 'Allows requesting data (TMDB, posters, announcements) through TorrServer to bypass blocks. Test: http://IP:8090/proxy/http://rutor.info';
+
+  @override
+  String get tsProxyHostsLabel => 'Proxy hosts list';
+
+  @override
+  String get tsProxyHostsHint => 'Enter domains separated by commas. Masks are supported, e.g.: *themoviedb.org, *tmdb.org, rutor.info';
+
+  @override
   String get playerSettingsTitle => 'Player Settings';
 
   @override
